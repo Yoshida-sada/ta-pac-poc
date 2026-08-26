@@ -1,0 +1,6 @@
+</> JavaScript
+
+function FindProxyForURL(ur1, host){
+  return "DIRECT";
+  }
+  
